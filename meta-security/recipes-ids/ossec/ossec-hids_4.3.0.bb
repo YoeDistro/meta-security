@@ -12,7 +12,7 @@ SRC_URI = "git://github.com/ossec/ossec-hids;branch=master;protocol=https \
 
 SRCREV = "bf797c759994015274f3bc31fe2bed278cce67ee"
 
-UPSTREAM_CHECK_COMMITS = "1"
+UPSTREAM_CHECK_COMMITS = True
 
 inherit autotools-brokensep  useradd
 
@@ -28,7 +28,7 @@ USERADD_PARAM:${PN} = "--system -g ${OSSEC_GID} --home-dir  \
                        ${OSSEC_DIR} --no-create-home  \
                        --shell /sbin/nologin ${BPN}"
 
-do_configure[noexec] = "1"
+do_configure[noexec] = True
 
 do_compile() {
   cd ${S}/src
