@@ -48,7 +48,7 @@ CARGO_LOCK_PATH = "${S}/Cargo.lock"
 require ${BPN}-crates.inc
 require ${BPN}-git-crates.inc
 
-UPSTREAM_CHECK_COMMITS = "1"
+UPSTREAM_CHECK_COMMITS = True
 
 CLAMAV_USER ?= "clamav"
 CLAMAV_GROUP ?= "clamav"
